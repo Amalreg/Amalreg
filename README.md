@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Amal 👋
 
-<!--
-**Amalreg/Amalreg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA student at Saintgits College of Engineering  
+📊 BCA graduate in Data Science  
+🏦 Former Relationship Manager at City Union Bank  
 
-Here are some ideas to get you started:
+### Currently Learning
+- Data Analysis with Python
+- Machine Learning fundamentals
+- Linux & Networking
+- Cybersecurity basics (TryHackMe)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools & Technologies
+- Python
+- Pandas, NumPy
+- Git & GitHub
+- Linux
+
+I'm building beginner-friendly projects and documenting my learning here.
+
